@@ -1,0 +1,23 @@
+import "./App.css";
+import { Plus } from "lucide-react";
+import Aside from "./layout/Aside";
+function App() {
+  return (
+    <div className="flex">
+      <Aside />
+      <main className="bg-background flex-1 h-screen">
+        <header className="flex flex-row justify-between items-center px-10 py-6">
+          <h2 className="text-3xl text-text-primary font-semibold py-10">
+            Projects
+          </h2>
+          <button className="flex items-center gap-2 border-2 px-6 h-18 rounded-2xl bg-accent cursor-pointer">
+            <Plus size={24} className="text-text-primary font-semibold" />
+            <span className="text-xl text-text-primary">New Project</span>
+          </button>
+        </header>
+      </main>
+    </div>
+  );
+}
+
+export default App;
