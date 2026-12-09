@@ -1,7 +1,11 @@
 import "./App.css";
 import { Plus } from "lucide-react";
 import Aside from "./layout/Aside";
+import Modal from "./layout/Modal";
+import { useState } from "react";
 function App() {
+  const [modal, setModal] = useState(false);
+
   return (
     <div className="flex">
       <Aside />
@@ -10,10 +14,14 @@ function App() {
           <h2 className="text-3xl text-text-primary font-semibold py-10">
             Projects
           </h2>
-          <button className="flex items-center gap-2 border-2 px-6 h-18 rounded-2xl bg-accent cursor-pointer">
+          <button
+            onClick={() => setModal(true)}
+            className="flex items-center gap-2 border-2 px-6 h-18 rounded-2xl bg-accent cursor-pointer"
+          >
             <Plus size={24} className="text-text-primary font-semibold" />
             <span className="text-xl text-text-primary">New Project</span>
           </button>
+          {modal && <Modal setModal={setModal} />}
         </header>
       </main>
     </div>
