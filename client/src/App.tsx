@@ -15,8 +15,18 @@ function App() {
             Projects
           </h2>
           <button
-            onClick={() => setModal(true)}
-            className="flex items-center gap-2 border-2 px-6 h-18 rounded-2xl bg-accent cursor-pointer"
+            onClick={(e) => {
+              setModal(true);
+              const button = e.currentTarget;
+
+              button.classList.remove(
+                "animate-squeeze",
+                "animate-duration-100",
+              );
+              void button.offsetWidth;
+              button.classList.add("animate-squeeze", "animate-duration-100");
+            }}
+            className=" flex items-center gap-2 border-2 px-6 h-18 rounded-2xl bg-accent cursor-pointer"
           >
             <Plus size={24} className="text-text-primary font-semibold" />
             <span className="text-xl text-text-primary">New Project</span>

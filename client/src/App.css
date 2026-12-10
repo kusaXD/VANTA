@@ -4,6 +4,7 @@
 @import "@fontsource/inter/700.css";
 
 @import "tailwindcss";
+@import "tailwind-animations";
 
 @theme {
   --color-background: #080808;

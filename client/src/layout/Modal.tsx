@@ -3,7 +3,7 @@ import type { ModalProps } from "../types/modal";
 import { Plus } from "lucide-react";
 function Modal({ setModal }: ModalProps) {
   return (
-    <div className="flex justify-center items-center fixed top-0 left-0 right-0 bottom-0">
+    <div className="animate-fade-in animate-duration-200 flex justify-center items-center fixed top-0 left-0 right-0 bottom-0">
       <div className=" bg-surface w-250 h-120 flex flex-col px-10 py-5">
         <h2 className="text-text-primary font-semibold text-3xl">
           Create Project
